@@ -15,7 +15,9 @@ export default defineConfig(({ mode, command }) => {
   const config: UserConfig = {
     plugins: [
       react(),
+
       svgr(),
+
       isDev
         && checker({
           overlay: {
@@ -28,7 +30,7 @@ export default defineConfig(({ mode, command }) => {
             lintCommand: 'oxlint .',
           },
         }),
-    ].filter(Boolean),
+    ],
 
     resolve: {
       tsconfigPaths: true,
@@ -38,9 +40,11 @@ export default defineConfig(({ mode, command }) => {
       },
     },
 
-    css: {
-      devSourcemap: isDev,
+    dev: {
+      sourcemap: true,
+    },
 
+    css: {
       preprocessorOptions: {
         scss: {
           additionalData: '@use "@/assets/styles/mixins.scss" as *;',
@@ -59,7 +63,7 @@ export default defineConfig(({ mode, command }) => {
               gzipSize: true,
               brotliSize: true,
             }),
-        ].filter(Boolean),
+        ],
 
         output: {
           codeSplitting: {

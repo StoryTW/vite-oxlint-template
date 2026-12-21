@@ -6,4 +6,5 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - '@storytw/eslint-config@2.2.2'
   - '@storytw/oxlint-config@1.2.1'
+  - vite@8.4.5
 
