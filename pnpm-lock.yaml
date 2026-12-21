@@ -19,8 +19,8 @@ importers:
         version: 19.3.1(react@19.3.1)
     devDependencies:
       '@storytw/oxlint-config':
-        specifier: 1.2.1
-        version: 1.2.1(oxlint@1.98.0)
+        specifier: 1.2.2
+        version: 1.2.2(oxlint@1.98.0)
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -602,8 +602,8 @@ packages:
       rollup:
         optional: true
 
-  '@storytw/oxlint-config@1.2.1':
-    resolution: {integrity: sha512-Zkhc/zsWrL/9kWX1KzkdKHGIJv0ROjKZvnRe320Rp/UG2LEuN6t07Y1WLwv3HFRJFq9rGdoJ/12+8MOqWrBcVg==}
+  '@storytw/oxlint-config@1.2.2':
+    resolution: {integrity: sha512-utrt9SnDWr6MZt4pyWDsklXdezz1Urr9CE5Sn/Pz438kguhEElWt2m+eRtYviziRa+1wmxuzK8lOtBu8BUz81g==}
     engines: {node: '>=24'}
     peerDependencies:
       oxlint: ^1.90.0
@@ -1809,7 +1809,7 @@ snapshots:
       estree-walker: 2.0.2
       picomatch: 4.0.5
 
-  '@storytw/oxlint-config@1.2.1(oxlint@1.98.0)':
+  '@storytw/oxlint-config@1.2.2(oxlint@1.98.0)':
     dependencies:
       oxlint: 1.98.0
 
